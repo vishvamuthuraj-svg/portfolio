@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Vetri Vishva M — Web Developer and ECE Student." />
+  <meta name="theme-color" content="#0A0A0A" />
+  <title>VETRI VISHVA M — Web Developer &amp; ECE Student</title>
+  <link rel="icon" type="image/jpeg" href="icon.jpg" />
+  <link rel="apple-touch-icon" href="icon.jpg" />
+
+  <!-- Google Fonts: Bebas Neue (display) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard navigation -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Subtle film grain overlay & letterbox bars -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="letterbox-bar letterbox-top" aria-hidden="true"></div>
+  <div class="letterbox-bar letterbox-bottom" aria-hidden="true"></div>
+
+  <!-- Custom desktop cursor (activated via CSS & JS on pointer: fine) -->
+  <div class="custom-cursor" id="custom-cursor" aria-hidden="true">
+    <span class="cursor-dot"></span>
+    <span class="cursor-ring"></span>
+  </div>
+
+  <!-- 1. Film-countdown loader (under 2s, skippable) -->
+  <div
+    class="loader"
+    id="loader"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Intro countdown"
+  >
+    <div class="loader-frame">
+      <div class="loader-crosshair" aria-hidden="true"></div>
+      <div class="loader-circle" aria-hidden="true">
+        <span class="loader-count" id="loader-count">3</span>
+      </div>
+      <p class="loader-caption">REEL 01 // VETRI VISHVA M</p>
+      <button
+        type="button"
+        class="loader-skip"
+        id="loader-skip"
+        aria-label="Skip intro countdown"
+      >
+        Skip Intro &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky minimal navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand" aria-label="Vetri Vishva M, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="icon.jpg" alt="" class="brand-icon" />
+        </span>
+        <span class="brand-text">VETRI VISHVA M</span>
+      </a>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" aria-hidden="true">&#9680;</span>
+          <span class="theme-label">LIGHT</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link"><span class="nav-num">01</span> About</a></li>
+          <li><a href="#work" class="nav-link"><span class="nav-num">02</span> Work</a></li>
+          <li><a href="#skills" class="nav-link"><span class="nav-num">03</span> Skills</a></li>
+          <li><a href="#credits" class="nav-link"><span class="nav-num">04</span> Credits</a></li>
+          <li><a href="#contact" class="nav-link"><span class="nav-num">05</span> Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-inner">
+        <p class="hero-eyebrow reveal" data-parallax="0.08">
+          <span class="accent-dot" aria-hidden="true"></span>
+          PORTFOLIO // 2026
+        </p>
+
+        <h1 class="hero-title reveal" data-parallax="0.14">
+          VETRI VISHVA M
+        </h1>
+
+        <p class="hero-subtitle reveal" data-parallax="0.1">
+          Web Developer and ECE Student
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#work" class="btn btn-primary" data-cursor="hover">View Work</a>
+          <a href="#contact" class="btn btn-ghost" data-cursor="hover">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-label">SCROLL</span>
+      </div>
+    </section>
+
+    <!-- 3. Scene 01 — About -->
+    <section class="scene section-about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="scene-header reveal">
+          <span class="scene-tag">SCENE 01</span>
+          <span class="scene-divider" aria-hidden="true"></span>
+          <span class="scene-meta">PROLOGUE</span>
+        </div>
+
+        <div class="about-grid">
+          <h2 class="scene-title reveal" id="about-heading">
+            ABOUT<br />THE MAKER
+          </h2>
+
+          <div class="about-copy reveal">
+            <p class="lead-text">
+              I'm a second-year Electronics and Communication Engineering student
+              looking for a web development internship. I build web applications with
+              HTML, CSS, JavaScript and Node.js, and solve problems using data
+              structures and algorithms.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Scene 02 — Work -->
+    <section class="scene section-work" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="scene-header reveal">
+          <span class="scene-tag">SCENE 02</span>
+          <span class="scene-divider" aria-hidden="true"></span>
+          <span class="scene-meta">SELECTED FRAMES</span>
+        </div>
+
+        <h2 class="scene-title reveal" id="work-heading">FEATURED WORK</h2>
+
+        <div class="work-list">
+          <!-- Project 1 -->
+          <article class="film-frame reveal" data-parallax="0.04">
+            <div class="frame-media" data-cursor="hover">
+              <!-- PLACEHOLDER PROJECT IMAGE: Replace this SVG/placeholder block with an <img> of your Hackathon Web App -->
+              <div
+                class="image-placeholder"
+                role="img"
+                aria-label="Placeholder image for Hackathon Web App"
+              >
+                <span class="placeholder-badge">PLACEHOLDER IMAGE</span>
+                <span class="placeholder-ratio">16 : 9 // FRAME 01</span>
+                <span class="placeholder-hint">Replace with Hackathon Web App screenshot</span>
+              </div>
+            </div>
+
+            <div class="frame-body">
+              <div class="frame-meta">
+                <span class="frame-index">REEL 01</span>
+                <span class="frame-year">2026 &bull; RUNNER-UP</span>
+              </div>
+              <h3 class="frame-title">Hackathon Web App</h3>
+              <p class="frame-desc">
+                Built in a team of 3 at P.S.R. Engineering College with Node.js and Supabase.
+              </p>
+              <ul class="frame-tags" aria-label="Technologies used">
+                <li>Node.js</li>
+                <li>Supabase</li>
+                <li>Team of 3</li>
+              </ul>
+              <div class="frame-links">
+                <!-- PLACEHOLDER LINKS: Replace # with your actual GitHub and Live Demo URLs -->
+                <a
+                  href="#placeholder-github-hackathon"
+                  class="text-link placeholder-link"
+                  title="Placeholder — add your GitHub repository URL"
+                  data-cursor="hover"
+                >
+                  GitHub Repo [Placeholder] &nearr;
+                </a>
+                <a
+                  href="#placeholder-demo-hackathon"
+                  class="text-link placeholder-link"
+                  title="Placeholder — add your Live Demo URL"
+                  data-cursor="hover"
+                >
+                  Live Demo [Placeholder] &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="film-frame reveal" data-parallax="0.04">
+            <div class="frame-media" data-cursor="hover">
+              <!-- PLACEHOLDER PROJECT IMAGE: Replace this SVG/placeholder block with an <img> of your Personal Portfolio Website -->
+              <div
+                class="image-placeholder"
+                role="img"
+                aria-label="Placeholder image for Personal Portfolio Website"
+              >
+                <span class="placeholder-badge">PLACEHOLDER IMAGE</span>
+                <span class="placeholder-ratio">16 : 9 // FRAME 02</span>
+                <span class="placeholder-hint">Replace with Portfolio Website screenshot</span>
+              </div>
+            </div>
+
+            <div class="frame-body">
+              <div class="frame-meta">
+                <span class="frame-index">REEL 02</span>
+                <span class="frame-year">2026 &bull; SOLO</span>
+              </div>
+              <h3 class="frame-title">Personal Portfolio Website</h3>
+              <p class="frame-desc">
+                Responsive one-page portfolio with scroll animations, canvas background,
+                and dark/light toggle.
+              </p>
+              <ul class="frame-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="frame-links">
+                <!-- PLACEHOLDER LINKS: Replace # with your actual GitHub and Live Demo URLs -->
+                <a
+                  href="#placeholder-github-portfolio"
+                  class="text-link placeholder-link"
+                  title="Placeholder — add your GitHub repository URL"
+                  data-cursor="hover"
+                >
+                  GitHub Repo [Placeholder] &nearr;
+                </a>
+                <a
+                  href="#placeholder-demo-portfolio"
+                  class="text-link placeholder-link"
+                  title="Placeholder — add your Live Demo URL"
+                  data-cursor="hover"
+                >
+                  Live Demo [Placeholder] &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Scene 03 — Skills -->
+    <section class="scene section-skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="scene-header reveal">
+          <span class="scene-tag">SCENE 03</span>
+          <span class="scene-divider" aria-hidden="true"></span>
+          <span class="scene-meta">TECHNICAL CRAFT</span>
+        </div>
+
+        <h2 class="scene-title reveal" id="skills-heading">SKILLS &amp; TOOLKIT</h2>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-category">Languages</h3>
+            <ul class="skill-list">
+              <li>C</li>
+              <li>C++</li>
+              <li>Python</li>
+              <li>R</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-category">Web Development</h3>
+            <ul class="skill-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Node.js</li>
+              <li>Responsive Design</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-category">Database</h3>
+            <ul class="skill-list">
+              <li>Supabase (PostgreSQL)</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-category">Tools</h3>
+            <ul class="skill-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-category">Foundations</h3>
+            <ul class="skill-list">
+              <li>DSA</li>
+              <li>OOP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Scene 04 — Timeline (Film Credits) -->
+    <section class="scene section-credits" id="credits" aria-labelledby="credits-heading">
+      <div class="container">
+        <div class="scene-header reveal">
+          <span class="scene-tag">SCENE 04</span>
+          <span class="scene-divider" aria-hidden="true"></span>
+          <span class="scene-meta">END ROLL</span>
+        </div>
+
+        <h2 class="scene-title reveal" id="credits-heading">CREDITS &amp; TIMELINE</h2>
+
+        <ol class="credits-roll">
+          <li class="credit-row reveal">
+            <span class="credit-role">EDUCATION</span>
+            <div class="credit-detail">
+              <h3 class="credit-title">B.E. ECE, P.S.R. Engineering College, Sivakasi</h3>
+              <p class="credit-sub">Expected March 2029 &bull; CGPA 7.15</p>
+            </div>
+            <span class="credit-year">2025 &ndash; 2029</span>
+          </li>
+
+          <li class="credit-row reveal">
+            <span class="credit-role">CERTIFICATE</span>
+            <div class="credit-detail">
+              <h3 class="credit-title">Embedded Systems</h3>
+              <p class="credit-sub">Jyesta Corporate Entity</p>
+            </div>
+            <span class="credit-year">2026</span>
+          </li>
+
+          <li class="credit-row reveal">
+            <span class="credit-role">CERTIFICATE</span>
+            <div class="credit-detail">
+              <h3 class="credit-title">Full Stack Web Development</h3>
+              <p class="credit-sub">CADpoint</p>
+            </div>
+            <span class="credit-year">2025</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7. Scene 05 — Contact -->
+    <section class="scene section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="scene-header reveal">
+          <span class="scene-tag">SCENE 05</span>
+          <span class="scene-divider" aria-hidden="true"></span>
+          <span class="scene-meta">FINALE</span>
+        </div>
+
+        <h2 class="scene-title reveal" id="contact-heading">GET IN TOUCH</h2>
+
+        <p class="contact-lead reveal">
+          Open to web development internships and collaborative engineering projects.
+        </p>
+
+        <div class="contact-links reveal">
+          <a
+            href="mailto:vishvamuthuraj@gmail.com"
+            class="contact-card"
+            data-cursor="hover"
+          >
+            <span class="contact-label">EMAIL</span>
+            <span class="contact-value">vishvamuthuraj@gmail.com</span>
+            <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/vetrivishva-m-953595429"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+            data-cursor="hover"
+          >
+            <span class="contact-label">LINKEDIN</span>
+            <span class="contact-value">linkedin.com/in/vetrivishva-m-953595429</span>
+            <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+
+          <a
+            href="https://github.com/vishvamuthuraj-svg"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+            data-cursor="hover"
+          >
+            <span class="contact-label">GITHUB</span>
+            <span class="contact-value">github.com/vishvamuthuraj-svg</span>
+            <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Vetri Vishva M.</p>
+      <a href="#hero" class="back-to-top" data-cursor="hover">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
