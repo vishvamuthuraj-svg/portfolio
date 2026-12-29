@@ -63,10 +63,6 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-body.is-loading {
-  overflow: hidden;
-}
-
 img {
   display: block;
   max-width: 100%;
@@ -209,83 +205,6 @@ button {
     height: 54px;
     opacity: 1;
   }
-}
-
-/* ==========================================================================
-   1. Film-Countdown Loader
-   ========================================================================== */
-.loader {
-  position: fixed;
-  inset: 0;
-  z-index: 500;
-  display: grid;
-  place-items: center;
-  background: #0A0A0A;
-  color: #EDEAE3;
-  transition: opacity 0.4s var(--ease-out), visibility 0.4s var(--ease-out);
-}
-
-.loader.is-hidden {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.loader-frame {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1.25rem;
-  padding: 2rem;
-  text-align: center;
-}
-
-.loader-crosshair {
-  position: absolute;
-  inset: -40px;
-  border: 1px solid rgba(237, 234, 227, 0.12);
-  pointer-events: none;
-}
-
-.loader-circle {
-  width: 112px;
-  height: 112px;
-  border-radius: 50%;
-  border: 2px solid #E0A458;
-  display: grid;
-  place-items: center;
-}
-
-.loader-count {
-  font-family: var(--font-display);
-  font-size: 4rem;
-  line-height: 1;
-  letter-spacing: 0.04em;
-  color: #EDEAE3;
-}
-
-.loader-caption {
-  margin: 0;
-  font-size: 0.75rem;
-  letter-spacing: 0.22em;
-  color: #A39E93;
-}
-
-.loader-skip {
-  margin-top: 0.5rem;
-  padding: 0.45rem 1rem;
-  border: 1px solid rgba(237, 234, 227, 0.28);
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #EDEAE3;
-  transition: border-color 0.2s ease, color 0.2s ease;
-}
-
-.loader-skip:hover {
-  border-color: #E0A458;
-  color: #E0A458;
 }
 
 /* ==========================================================================
@@ -1032,7 +951,6 @@ button {
   }
 
   .skip-link,
-  .loader,
   .film-grain,
   .letterbox-bar,
   .custom-cursor,
@@ -1044,8 +962,7 @@ button {
   }
 
   html,
-  body,
-  body.is-loading {
+  body {
     overflow: visible !important;
     background: #0A0A0A !important;
     color: #EDEAE3 !important;

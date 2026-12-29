@@ -5,55 +5,7 @@
   const root = document.documentElement;
 
   /* ========================================================================
-     1. Film-Countdown Loader (< 2 seconds, skippable)
-     ======================================================================== */
-  const loader = document.getElementById('loader');
-  const loaderCount = document.getElementById('loader-count');
-  const loaderSkip = document.getElementById('loader-skip');
-
-  function dismissLoader() {
-    if (!loader || loader.classList.contains('is-hidden')) return;
-    loader.classList.add('is-hidden');
-    document.body.classList.remove('is-loading');
-  }
-
-  if (loader) {
-    if (prefersReducedMotion) {
-      dismissLoader();
-    } else {
-      document.body.classList.add('is-loading');
-      let count = 3;
-      const stepMs = 450; // 3 * 450ms = 1.35s total
-
-      const timer = window.setInterval(() => {
-        count -= 1;
-        if (count >= 1 && loaderCount) {
-          loaderCount.textContent = String(count);
-        } else {
-          window.clearInterval(timer);
-          dismissLoader();
-        }
-      }, stepMs);
-
-      const skipNow = () => {
-        window.clearInterval(timer);
-        dismissLoader();
-      };
-
-      if (loaderSkip) {
-        loaderSkip.addEventListener('click', skipNow);
-      }
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !loader.classList.contains('is-hidden')) {
-          skipNow();
-        }
-      });
-    }
-  }
-
-  /* ========================================================================
-     2. Dark / Light Theme Toggle
+     1. Dark / Light Theme Toggle
      ======================================================================== */
   const themeToggle = document.getElementById('theme-toggle');
   const themeLabel = themeToggle ? themeToggle.querySelector('.theme-label') : null;

@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/Vetrivishva.M/Desktop/portfolio",
+  "configFile": null,
+  "mode": "development",
+  "pid": 53472,
+  "startTime": "win32:639340672133057654",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
